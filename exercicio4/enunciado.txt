@@ -1,0 +1,3 @@
+Esse é o principal exercício e é onde você deve construir um fluxo inteiro de RPA utilizando selenium, nos moldes demonstrado no exemplo 2.
+
+Os requisitos mínimos são a coleta de 2 ou mais links, armazenados, inicialmente em uma planilha, a cota das informações necessárias e o armazenamento em uma planilha formatada e renomeada através do mesmo notebook/código.

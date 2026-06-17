@@ -1,0 +1,1 @@
+Crie um código que renomeie os arquivos no repositório atual, seja o mesmo dos demais exercícios ou outra pasta da sua vontade.

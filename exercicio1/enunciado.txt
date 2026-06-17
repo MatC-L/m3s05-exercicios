@@ -1,0 +1,1 @@
+Código para leitura de uma planilha que fique no mesmo repositório do código e crie um df com ela utilizando pandas.

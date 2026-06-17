@@ -1,0 +1,1 @@
+Crie uma função que colete dados de um site, preferencialmente um que não barre o teste como demonstramos em sala, e utilize a configuração padrão demonstrada e compartilhada.
